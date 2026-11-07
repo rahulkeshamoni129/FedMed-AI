@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: fedmed-ai-backend
+    env: python
+    rootDir: backend
+    buildCommand: "pip install --upgrade pip && pip install -r requirements.txt"
+    startCommand: "python -u run.py"
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: PORT
+        value: "10000"
+      - key: HOST
+        value: "0.0.0.0"
