@@ -1,0 +1,67 @@
+[
+  {
+    "feature": "thal",
+    "label": "Thallium Perfusion Status",
+    "mean_abs_shap": 0.0453
+  },
+  {
+    "feature": "slope",
+    "label": "Peak ST Slope",
+    "mean_abs_shap": 0.0369
+  },
+  {
+    "feature": "age",
+    "label": "Age (years)",
+    "mean_abs_shap": 0.0332
+  },
+  {
+    "feature": "oldpeak",
+    "label": "ST Depression (oldpeak)",
+    "mean_abs_shap": 0.0257
+  },
+  {
+    "feature": "sex",
+    "label": "Biological Sex",
+    "mean_abs_shap": 0.0246
+  },
+  {
+    "feature": "exang",
+    "label": "Exercise-Induced Angina",
+    "mean_abs_shap": 0.0184
+  },
+  {
+    "feature": "trestbps",
+    "label": "Resting Blood Pressure",
+    "mean_abs_shap": 0.0173
+  },
+  {
+    "feature": "restecg",
+    "label": "Resting ECG Abnormality",
+    "mean_abs_shap": 0.0168
+  },
+  {
+    "feature": "thalach",
+    "label": "Max Heart Rate Achieved",
+    "mean_abs_shap": 0.0156
+  },
+  {
+    "feature": "ca",
+    "label": "Fluoroscopy Major Vessels",
+    "mean_abs_shap": 0.0117
+  },
+  {
+    "feature": "fbs",
+    "label": "Fasting Blood Sugar",
+    "mean_abs_shap": 0.0102
+  },
+  {
+    "feature": "cp",
+    "label": "Chest Pain Type",
+    "mean_abs_shap": 0.0041
+  },
+  {
+    "feature": "chol",
+    "label": "Serum Cholesterol",
+    "mean_abs_shap": 0.0021
+  }
+]

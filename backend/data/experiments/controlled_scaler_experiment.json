@@ -1,0 +1,50 @@
+{
+  "centralized": {
+    "roc_auc": 0.9094930655188904,
+    "accuracy": 0.8097826086956522,
+    "precision": 0.8383838383838383,
+    "recall": 0.8137254901960784,
+    "f1_score": 0.8258706467661692,
+    "brier_score": 0.12242279201745987,
+    "ece": 0.3318522183588989,
+    "confusion_matrix": {
+      "TN": 66,
+      "FP": 16,
+      "FN": 19,
+      "TP": 83
+    },
+    "training_time_s": 27.688
+  },
+  "local_scaler_fedavg": {
+    "roc_auc": 0.9189383070301291,
+    "accuracy": 0.8478260869565217,
+    "precision": 0.8425925925925926,
+    "recall": 0.8921568627450981,
+    "f1_score": 0.8666666666666667,
+    "brier_score": 0.10971350967884064,
+    "ece": 0.3389220554381609,
+    "confusion_matrix": {
+      "TN": 65,
+      "FP": 17,
+      "FN": 11,
+      "TP": 91
+    },
+    "training_time_s": 23.006
+  },
+  "shared_scaler_fedavg": {
+    "roc_auc": 0.9161884265901484,
+    "accuracy": 0.8478260869565217,
+    "precision": 0.8363636363636363,
+    "recall": 0.9019607843137255,
+    "f1_score": 0.8679245283018868,
+    "brier_score": 0.11052893847227097,
+    "ece": 0.31953500190992723,
+    "confusion_matrix": {
+      "TN": 64,
+      "FP": 18,
+      "FN": 10,
+      "TP": 92
+    },
+    "training_time_s": 22.242
+  }
+}

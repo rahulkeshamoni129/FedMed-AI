@@ -1,0 +1,236 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #090d16;
+  --foreground: #f8fafc;
+  --card: #0f172a;
+  --card-foreground: #f8fafc;
+}
+
+.light {
+  --background: #f1f5f9;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+}
+
+/* Light Theme Component Overrides for High Clinical Contrast */
+.light body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.light .bg-slate-950 {
+  background-color: #ffffff !important;
+}
+
+.light .bg-slate-900,
+.light .bg-slate-900\/90,
+.light .bg-slate-900\/80 {
+  background-color: #f8fafc !important;
+}
+
+.light .bg-slate-950\/80,
+.light .bg-slate-950\/90,
+.light .bg-slate-950\/70 {
+  background-color: #f1f5f9 !important;
+}
+
+.light .border-slate-800,
+.light .border-slate-800\/80,
+.light .border-slate-850,
+.light .border-slate-900 {
+  border-color: #e2e8f0 !important;
+}
+
+.light .border-slate-700 {
+  border-color: #cbd5e1 !important;
+}
+
+.light .text-white {
+  color: #0f172a !important;
+}
+
+.light .text-slate-100 {
+  color: #1e293b !important;
+}
+
+.light .text-slate-200 {
+  color: #334155 !important;
+}
+
+.light .text-slate-300 {
+  color: #475569 !important;
+}
+
+.light .text-slate-400 {
+  color: #64748b !important;
+}
+
+.light .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+/* Accent Containers in Light Mode */
+.light .bg-cyan-950,
+.light .bg-cyan-950\/80,
+.light .bg-cyan-950\/60 {
+  background-color: #ecfeff !important;
+}
+
+.light .text-cyan-300 {
+  color: #0891b2 !important;
+}
+
+.light .text-cyan-400 {
+  color: #0284c7 !important;
+}
+
+.light .border-cyan-500\/40,
+.light .border-cyan-800\/40,
+.light .border-cyan-800\/60 {
+  border-color: #67e8f9 !important;
+}
+
+.light .bg-teal-950,
+.light .bg-teal-950\/80,
+.light .bg-teal-950\/60 {
+  background-color: #f0fdfa !important;
+}
+
+.light .text-teal-300,
+.light .text-teal-400 {
+  color: #0d9488 !important;
+}
+
+.light .border-teal-500\/40,
+.light .border-teal-800\/40 {
+  border-color: #5eead4 !important;
+}
+
+.light .bg-emerald-950,
+.light .bg-emerald-950\/80,
+.light .bg-emerald-950\/60 {
+  background-color: #ecfdf5 !important;
+}
+
+.light .text-emerald-300,
+.light .text-emerald-400 {
+  color: #059669 !important;
+}
+
+.light .bg-amber-950,
+.light .bg-amber-950\/60,
+.light .bg-amber-950\/30 {
+  background-color: #fffbeb !important;
+}
+
+.light .text-amber-300,
+.light .text-amber-400 {
+  color: #d97706 !important;
+}
+
+.light .bg-rose-950,
+.light .bg-rose-950\/60,
+.light .bg-rose-950\/40 {
+  background-color: #fff1f2 !important;
+}
+
+.light .text-rose-300,
+.light .text-rose-400 {
+  color: #e11d48 !important;
+}
+
+.light .bg-indigo-950,
+.light .bg-indigo-950\/80 {
+  background-color: #eef2ff !important;
+}
+
+.light .text-indigo-300,
+.light .text-indigo-400 {
+  color: #4f46e5 !important;
+}
+
+/* Light Mode Input Elements */
+.light input,
+.light select,
+.light textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+.light input:focus,
+.light select:focus,
+.light textarea:focus {
+  border-color: #0891b2 !important;
+}
+
+/* Light Mode Scrollbars */
+.light ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+.light ::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+}
+.light ::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #06b6d4;
+}
+
+/* Glowing Border Utilities */
+.glow-cyan {
+  box-shadow: 0 0 20px -3px rgba(6, 182, 212, 0.25);
+}
+
+.glow-teal {
+  box-shadow: 0 0 20px -3px rgba(13, 148, 136, 0.25);
+}
+
+.glow-amber {
+  box-shadow: 0 0 20px -3px rgba(245, 158, 11, 0.25);
+}
+
+.glow-indigo {
+  box-shadow: 0 0 20px -3px rgba(99, 102, 241, 0.25);
+}
+
+/* Grid Pattern Background */
+.bg-grid-pattern {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+.light .bg-grid-pattern {
+  background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+}
+

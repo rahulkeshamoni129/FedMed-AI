@@ -1,0 +1,115 @@
+{
+  "dataset": "UCI Multi-Center Heart Disease (Combined 4 Hospitals)",
+  "total_records": 920,
+  "train_records": 736,
+  "test_records": 184,
+  "load_time_s": 0.005,
+  "preprocessing_time_s": 0.0779,
+  "centralized_benchmark": {
+    "accuracy": 0.8315217391304348,
+    "roc_auc": 0.9179818268770924,
+    "f1_score": 0.8442211055276382,
+    "precision": 0.865979381443299,
+    "recall": 0.8235294117647058,
+    "sensitivity": 0.8235294117647058,
+    "specificity": 0.8414634146341463,
+    "brier_score": 0.1125536784529686,
+    "confusion_matrix": {
+      "TN": 69,
+      "FP": 13,
+      "FN": 18,
+      "TP": 84
+    },
+    "prediction_latency_ms": 0.115,
+    "training_time_s": 6.484
+  },
+  "isolated_local_models": {
+    "Hospital A": {
+      "accuracy": 0.8260869565217391,
+      "roc_auc": 0.9007651841224295,
+      "f1_score": 0.8383838383838383,
+      "precision": 0.8645833333333334,
+      "recall": 0.8137254901960784,
+      "sensitivity": 0.8137254901960784,
+      "specificity": 0.8414634146341463,
+      "brier_score": 0.12616261839866638,
+      "confusion_matrix": {
+        "TN": 69,
+        "FP": 13,
+        "FN": 19,
+        "TP": 83
+      },
+      "prediction_latency_ms": 0.0,
+      "training_time_s": 1.203
+    },
+    "Hospital B": {
+      "accuracy": 0.5489130434782609,
+      "roc_auc": 0.8537780966044954,
+      "f1_score": 0.7087719298245614,
+      "precision": 0.5519125683060109,
+      "recall": 0.9901960784313726,
+      "sensitivity": 0.9901960784313726,
+      "specificity": 0.0,
+      "brier_score": 0.3532007336616516,
+      "confusion_matrix": {
+        "TN": 0,
+        "FP": 82,
+        "FN": 1,
+        "TP": 101
+      },
+      "prediction_latency_ms": 0.005,
+      "training_time_s": 0.208
+    },
+    "Hospital C": {
+      "accuracy": 0.8478260869565217,
+      "roc_auc": 0.898493543758967,
+      "f1_score": 0.8715596330275229,
+      "precision": 0.8189655172413793,
+      "recall": 0.9313725490196079,
+      "sensitivity": 0.9313725490196079,
+      "specificity": 0.7439024390243902,
+      "brier_score": 0.12404907494783401,
+      "confusion_matrix": {
+        "TN": 61,
+        "FP": 21,
+        "FN": 7,
+        "TP": 95
+      },
+      "prediction_latency_ms": 0.005,
+      "training_time_s": 0.755
+    }
+  },
+  "federated_model": {
+    "accuracy": 0.8315217391304348,
+    "roc_auc": 0.9063845050215208,
+    "f1_score": 0.8472906403940886,
+    "precision": 0.8514851485148515,
+    "recall": 0.8431372549019608,
+    "sensitivity": 0.8431372549019608,
+    "specificity": 0.8170731707317073,
+    "brier_score": 0.11948303878307343,
+    "confusion_matrix": {
+      "TN": 67,
+      "FP": 15,
+      "FN": 16,
+      "TP": 86
+    },
+    "prediction_latency_ms": 0.0,
+    "training_time_s": 4.5,
+    "model_hash": "sha256-d9437a560301779dccab"
+  },
+  "dirichlet_partitions": {
+    "Hospital A": {
+      "records": 401,
+      "positive_rate": 0.4538653366583541
+    },
+    "Hospital B": {
+      "records": 52,
+      "positive_rate": 0.9230769230769231
+    },
+    "Hospital C": {
+      "records": 283,
+      "positive_rate": 0.6254416961130742
+    }
+  }
+}

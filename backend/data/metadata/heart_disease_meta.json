@@ -1,0 +1,50 @@
+{
+  "dataset_name": "UCI Multi-Center Heart Disease",
+  "official_source": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "download_timestamp": "2026-11-02T07:58:02.342942Z",
+  "raw_files": {
+    "cleveland": {
+      "path": "data\\raw\\uci_heart_cleveland.data",
+      "sha256": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+      "size_bytes": 18461,
+      "source_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.cleveland.data"
+    },
+    "hungarian": {
+      "path": "data\\raw\\uci_heart_hungarian.data",
+      "sha256": "d1ad108f785768cd3d7e82dc522e6f5a61eea93cccfb3a46ee8076f73fc3d796",
+      "size_bytes": 10263,
+      "source_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.hungarian.data"
+    },
+    "switzerland": {
+      "path": "data\\raw\\uci_heart_switzerland.data",
+      "sha256": "834a405ccf5b66ab4056bb77794adc8df0b7125186454c0a1d002d33c6c3b314",
+      "size_bytes": 4109,
+      "source_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.switzerland.data"
+    },
+    "va": {
+      "path": "data\\raw\\uci_heart_va.data",
+      "sha256": "e7c93d8d0d2acdadfa4c5e8de768e2191e7f618b952e29623f1f0d5949ff6b8f",
+      "size_bytes": 6737,
+      "source_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.va.data"
+    }
+  },
+  "processed_file": {
+    "path": "data\\processed\\heart_disease_processed.csv",
+    "sha256": "adcf1f0c633989585b471cb982d4a4c8322f0d071f6bae9d650e6adb64873700",
+    "records": 920,
+    "features": 13,
+    "missing_values_handled": 1759,
+    "duplicate_records": 2,
+    "class_distribution": {
+      "1": 509,
+      "0": 411
+    },
+    "institution_distribution": {
+      "cleveland": 303,
+      "hungarian": 294,
+      "va": 200,
+      "switzerland": 123
+    }
+  }
+}

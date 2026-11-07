@@ -1,0 +1,246 @@
+{
+  "title": "FedMed AI Consolidated Empirical Research Results",
+  "dataset_provenance": {
+    "source": "UCI Multi-Center Heart Disease Dataset (Cleveland, Hungarian, Switzerland, Long Beach)",
+    "total_cases": 920,
+    "features_count": 13,
+    "train_split": 736,
+    "holdout_test_split": 184,
+    "random_seed": 42
+  },
+  "hyperparameters": {
+    "model_architecture": "HeartDiseaseNet (PyTorch MLP: 13 -> 64 -> 32 -> 1, LeakyReLU, MC Dropout)",
+    "learning_rate": 0.005,
+    "batch_size": 16,
+    "local_epochs": 5,
+    "total_federated_rounds": 10,
+    "dp_noise_multiplier": 0.85,
+    "dp_clipping_norm": 1.0,
+    "target_delta": 1e-05,
+    "sampling_mechanism": "Poisson Subsampling (q=0.04)"
+  },
+  "benchmarks_comparison": [],
+  "fairness_disparity": {},
+  "privacy_accounting": {
+    "differential_privacy": true,
+    "epsilon": 11.257,
+    "delta": 1e-05,
+    "noise_multiplier": 0.85,
+    "clipping_norm": 1.0,
+    "sampling_rate_q": 0.04,
+    "client_dataset_size": 400,
+    "batch_size": 16,
+    "local_epochs": 3,
+    "num_rounds": 10,
+    "total_sgd_steps": 750,
+    "total_patient_steps": 750,
+    "total_system_steps_all_hospitals": 2250,
+    "composition_type": "Parallel across hospitals (disjoint datasets) + Sequential across rounds",
+    "accountant_engine": "Opacus RDPAccountant (Mironov et al.)",
+    "round_history": [
+      {
+        "round": 1,
+        "cumulative_steps": 75,
+        "cumulative_epsilon": 4.357
+      },
+      {
+        "round": 2,
+        "cumulative_steps": 150,
+        "cumulative_epsilon": 5.511
+      },
+      {
+        "round": 3,
+        "cumulative_steps": 225,
+        "cumulative_epsilon": 6.459
+      },
+      {
+        "round": 4,
+        "cumulative_steps": 300,
+        "cumulative_epsilon": 7.293
+      },
+      {
+        "round": 5,
+        "cumulative_steps": 375,
+        "cumulative_epsilon": 8.055
+      },
+      {
+        "round": 6,
+        "cumulative_steps": 450,
+        "cumulative_epsilon": 8.764
+      },
+      {
+        "round": 7,
+        "cumulative_steps": 525,
+        "cumulative_epsilon": 9.43
+      },
+      {
+        "round": 8,
+        "cumulative_steps": 600,
+        "cumulative_epsilon": 10.062
+      },
+      {
+        "round": 9,
+        "cumulative_steps": 675,
+        "cumulative_epsilon": 10.669
+      },
+      {
+        "round": 10,
+        "cumulative_steps": 750,
+        "cumulative_epsilon": 11.257
+      }
+    ],
+    "round_expenditures": [
+      {
+        "round": 1,
+        "cumulative_steps": 75,
+        "cumulative_epsilon": 4.357
+      },
+      {
+        "round": 2,
+        "cumulative_steps": 150,
+        "cumulative_epsilon": 5.511
+      },
+      {
+        "round": 3,
+        "cumulative_steps": 225,
+        "cumulative_epsilon": 6.459
+      },
+      {
+        "round": 4,
+        "cumulative_steps": 300,
+        "cumulative_epsilon": 7.293
+      },
+      {
+        "round": 5,
+        "cumulative_steps": 375,
+        "cumulative_epsilon": 8.055
+      },
+      {
+        "round": 6,
+        "cumulative_steps": 450,
+        "cumulative_epsilon": 8.764
+      },
+      {
+        "round": 7,
+        "cumulative_steps": 525,
+        "cumulative_epsilon": 9.43
+      },
+      {
+        "round": 8,
+        "cumulative_steps": 600,
+        "cumulative_epsilon": 10.062
+      },
+      {
+        "round": 9,
+        "cumulative_steps": 675,
+        "cumulative_epsilon": 10.669
+      },
+      {
+        "round": 10,
+        "cumulative_steps": 750,
+        "cumulative_epsilon": 11.257
+      }
+    ]
+  },
+  "attack_evaluations": {
+    "membership_inference": {
+      "unprotected": {
+        "attack_type": "Membership Inference (Loss Disparity Threshold)",
+        "attacker_accuracy": 51.3,
+        "attacker_auc": 0.512,
+        "random_baseline": 50.0,
+        "vulnerability_tier": "Low"
+      },
+      "protected": {
+        "attack_type": "Membership Inference (Loss Disparity Threshold)",
+        "attacker_accuracy": 50.43,
+        "attacker_auc": 0.51,
+        "random_baseline": 50.0,
+        "vulnerability_tier": "Low"
+      },
+      "risk_mitigation": "Reduced attacker accuracy from 51.3% to 50.43%"
+    },
+    "gradient_inversion": {
+      "unprotected": {
+        "attack_type": "Deep Gradient Inversion (DLG)",
+        "reconstruction_mse": 0.7429,
+        "reconstruction_status": "Partially Vulnerable",
+        "defense_active": false
+      },
+      "protected": {
+        "attack_type": "Deep Gradient Inversion (DLG)",
+        "reconstruction_mse": 3.19,
+        "reconstruction_status": "Blocked (High Inversion Distortion)",
+        "defense_active": true
+      },
+      "risk_mitigation": "Noise injection distorts inversion gradients, preventing patient feature recovery"
+    }
+  },
+  "global_shap_feature_importance": [
+    {
+      "feature": "thal",
+      "label": "Thallium Perfusion Status",
+      "mean_abs_shap": 0.0453
+    },
+    {
+      "feature": "slope",
+      "label": "Peak ST Slope",
+      "mean_abs_shap": 0.0369
+    },
+    {
+      "feature": "age",
+      "label": "Age (years)",
+      "mean_abs_shap": 0.0332
+    },
+    {
+      "feature": "oldpeak",
+      "label": "ST Depression (oldpeak)",
+      "mean_abs_shap": 0.0257
+    },
+    {
+      "feature": "sex",
+      "label": "Biological Sex",
+      "mean_abs_shap": 0.0246
+    },
+    {
+      "feature": "exang",
+      "label": "Exercise-Induced Angina",
+      "mean_abs_shap": 0.0184
+    },
+    {
+      "feature": "trestbps",
+      "label": "Resting Blood Pressure",
+      "mean_abs_shap": 0.0173
+    },
+    {
+      "feature": "restecg",
+      "label": "Resting ECG Abnormality",
+      "mean_abs_shap": 0.0168
+    },
+    {
+      "feature": "thalach",
+      "label": "Max Heart Rate Achieved",
+      "mean_abs_shap": 0.0156
+    },
+    {
+      "feature": "ca",
+      "label": "Fluoroscopy Major Vessels",
+      "mean_abs_shap": 0.0117
+    },
+    {
+      "feature": "fbs",
+      "label": "Fasting Blood Sugar",
+      "mean_abs_shap": 0.0102
+    },
+    {
+      "feature": "cp",
+      "label": "Chest Pain Type",
+      "mean_abs_shap": 0.0041
+    },
+    {
+      "feature": "chol",
+      "label": "Serum Cholesterol",
+      "mean_abs_shap": 0.0021
+    }
+  ]
+}

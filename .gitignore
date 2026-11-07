@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Production Build Artifacts
+dist/
+build/
+
+# Python Caches & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+
+# Operating System & IDE Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ad-Hoc Diagnostic & Scratch Scripts
+audit_research_integrity.py
+mc_dropout_study.py
+backend/check_*.py
+backend/find_*.py
+backend/test_*.py
+backend/verify_*.py
+backend/security_scan.py
+
+# Empty / Unused Database Vaults
+backend/data/federated_vault.db
+backend/fedmed_fl.db
+
+# Large Raw Datasets (Processed 920-record CSVs remain committed)
+backend/data/raw/
+backend/data/processed/diabetes_130_processed.csv

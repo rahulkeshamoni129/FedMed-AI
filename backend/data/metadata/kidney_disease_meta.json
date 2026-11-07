@@ -1,0 +1,24 @@
+{
+  "dataset_name": "UCI Chronic Kidney Disease (CKD)",
+  "official_source": "https://archive.ics.uci.edu/dataset/336/chronic+kidney+disease",
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "download_timestamp": "2026-11-02T07:58:12.810021Z",
+  "raw_file": {
+    "path": "data\\raw\\chronic_kidney_disease_raw.csv",
+    "sha256": "28dd29b9808f90751a98c42e19cce4e494f4c0077c289d144e904e23d2189d84",
+    "records": 400,
+    "source_url": "https://raw.githubusercontent.com/brarajit18/CKD-Prediction-using-KNN/master/kidney_disease.csv"
+  },
+  "processed_file": {
+    "path": "data\\processed\\kidney_disease_processed.csv",
+    "sha256": "1f8ef3ac68c4f81eaafbaa52bbaef589cf5e8aa6683ab5d5c4bf54761b49a948",
+    "records": 400,
+    "features": 24,
+    "missing_values_handled": 1012,
+    "duplicate_records": 0,
+    "class_distribution": {
+      "1": 250,
+      "0": 150
+    }
+  }
+}
