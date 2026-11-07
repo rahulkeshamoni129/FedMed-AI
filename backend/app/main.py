@@ -7,6 +7,10 @@ from app.api.federation import router as federation_router
 from app.api.benchmarks import router as benchmarks_router
 from app.api.websockets import ws_manager
 from app.fl.simulation import fl_manager
+import os
+
+cors_origins_env = os.environ.get("CORS_ORIGINS", "*")
+allowed_origins = [o.strip() for o in cors_origins_env.split(",") if o.strip()] or ["*"]
 
 app = FastAPI(
     title="FedMed AI — Enterprise Federated Healthcare Decision Platform",
@@ -16,7 +20,7 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
