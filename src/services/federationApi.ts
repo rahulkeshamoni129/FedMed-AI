@@ -1,4 +1,4 @@
-const API_BASE = (import.meta.env.VITE_API_BASE_URL as string) || 'http://127.0.0.1:8000';
+const API_BASE = (import.meta.env.VITE_API_BASE_URL as string) || 'https://fedmed-ai-backend-production.up.railway.app';
 
 export interface HospitalSpecificViewResponse {
   hospital_id: string;
