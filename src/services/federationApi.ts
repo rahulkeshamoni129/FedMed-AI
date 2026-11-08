@@ -1,4 +1,6 @@
-const API_BASE = (import.meta.env.VITE_API_BASE_URL as string) || 'https://fedmed-ai-backend-production.up.railway.app';
+const rawApiBase = (import.meta.env.VITE_API_BASE_URL as string) || 'https://fedmed-ai-backend-production.up.railway.app';
+// Strip any trailing slash so template strings `${API_BASE}/api/...` never produce a double-slash `//api/...` (which causes FastAPI 404)
+const API_BASE = rawApiBase.replace(/\/+$/, '');
 
 export interface HospitalSpecificViewResponse {
   hospital_id: string;
